@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1768b2"><meta name="description" content="Bolalar uchun 25 payg‘ambar qissalari asosida rasmli o‘quv o‘yini">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Ilm Olami — Payg‘ambarlar qissalari</title>
+</head>
+<body>
+<header class="topbar"><div class="brand">🌟 Ilm Olami</div><button id="parentOpen" class="small-btn">⚙ Ota-ona</button></header>
+<main>
+<section id="home" class="screen active">
+  <div class="hero"><img src="assets/dashboard-3d.png" alt="Ilm Olami 3D ta’lim olami"><div class="hero-copy"><span class="eyebrow">BILIM OLAMIGA SAYOHAT</span><h1>Payg‘ambarlar qissalari</h1><p>Rasmlarni ko‘r, tingla va to‘g‘ri javobni top!</p><button id="startBtn" class="primary">O‘rganishni boshlash <span>➜</span></button></div></div>
+  <div class="section-head"><div><h2>O‘rganish bo‘limi</h2><p>Avval 3 ta namunaviy qissa tayyorlangan</p></div><span class="pill">3 ta qissa</span></div>
+  <div id="storyCards" class="story-grid"></div>
+  <div class="notice">Eslatma: Payg‘ambarlar tasvirlanmaydi. Rasmlarda faqat qissalarga aloqador ramziy manzaralar va buyumlar ko‘rsatiladi.</div>
+  <details class="prophets-list"><summary>25 payg‘ambar ro‘yxati</summary><div id="prophetNames" class="names"></div></details>
+</section>
+<section id="quiz" class="screen">
+  <div class="quiz-head"><button id="backHome" class="back">← Orqaga</button><span id="progress" class="pill">1 / 3</span></div>
+  <div class="question-card"><span class="eyebrow">RASMLI SAVOL</span><h1 id="questionText"></h1><button id="playQuestion" class="audio-btn">🔊 Savolni tinglash</button></div>
+  <div class="section-head"><div><h2>To‘g‘ri rasmni tanla</h2><p>To‘rtta rasmdan bittasini tanla</p></div></div>
+  <div id="answers" class="answers"></div>
+  <div id="feedback" class="feedback" aria-live="polite"></div>
+  <div class="quiz-actions"><button id="nextBtn" class="primary" disabled>Keyingi savol ➜</button></div>
+</section>
+<section id="done" class="screen done">
+  <div class="trophy">🏆</div><h1>Barakalla!</h1><p id="scoreText">Mashq tugadi.</p><button id="againBtn" class="primary">Yana mashq qilish</button><button id="doneHome" class="secondary">Bosh sahifaga qaytish</button>
+</section>
+</main>
+<div id="parentModal" class="modal" aria-hidden="true">
+ <div class="modal-card"><div class="modal-head"><div><span class="eyebrow">OTA-ONA UCHUN</span><h2>Ovoz sozlamalari</h2></div><button id="parentClose" class="close">✕</button></div>
+ <p class="muted">Har bir savol va rag‘batlantiruvchi ibora uchun o‘z ovozingizni yozib saqlang. Yozuvlar shu qurilmaning brauzerida saqlanadi.</p>
+ <label class="field-label" for="audioKey">Qaysi matn uchun ovoz yozamiz?</label><select id="audioKey"></select>
+ <div class="voice-text" id="audioText"></div>
+ <div class="record-row"><button id="recordBtn" class="record">● Yozishni boshlash</button><span id="recordStatus" class="muted">Hali yozuv yo‘q</span></div>
+ <div class="record-row"><button id="playRecorded" class="secondary" disabled>▶ Tinglash</button><button id="deleteRecorded" class="danger" disabled>Ovozni o‘chirish</button></div>
+ <label class="field-label" for="audioUpload">Yoki tayyor audio fayl yuklang</label><input id="audioUpload" type="file" accept="audio/*">
+ <div class="modal-foot"><span class="muted">Mikrofon uchun brauzer ruxsati kerak. Sayt HTTPS orqali ochilishi lozim.</span><button id="parentDone" class="primary">Tayyor</button></div>
+ </div>
+</div>
+<footer>© Ilm Olami · Bolalar uchun o‘quv prototipi</footer>
+<script src="app.js"></script>
+</body></html>
