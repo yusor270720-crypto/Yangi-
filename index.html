@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#eef5fb">
+  <title>Ilm Olami</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button type="button" class="brand" data-home="1">Ilm Olami</button>
+    <button type="button" id="parentOpen" class="parent-btn">⚙️ Ota-ona paneli</button>
+  </header>
+
+  <main>
+    <!-- BOSH SAHIFA: 4 TA BO'LIM BIR EKRANGA TENG SIG'ADI -->
+    <section id="home" class="screen active">
+      <div class="home-head">
+        <h2>Ta’lim bo‘limlari</h2>
+        <span class="badge">4 bo‘lim</span>
+      </div>
+
+      <div class="module-list">
+        <button type="button" class="module-card" data-open="manners">
+          <div class="module-media">
+            <img src="assets/banner_odob.jpeg" alt="Odob-axloq" onerror="handleImgError(this, 'Odob-axloq', '#e6f4ea', '#1b6b3a')">
+          </div>
+          <div class="module-info">
+            <div class="module-text">
+              <h3>Odob-axloq</h3>
+              <p id="mannersSub">Kunlik 15 ta mashq + takror</p>
+            </div>
+            <span class="module-icon">🔊</span>
+          </div>
+        </button>
+
+        <button type="button" class="module-card" data-open="prophets">
+          <div class="module-media">
+            <img src="assets/banner_paygambar.jpeg" alt="25 payg‘ambar" onerror="handleImgError(this, '25 payg‘ambar', '#e8f1fb', '#145485')">
+          </div>
+          <div class="module-info">
+            <div class="module-text">
+              <h3>25 payg‘ambar</h3>
+              <p>Ketma-ket savol-javob</p>
+            </div>
+            <span class="module-icon">📖</span>
+          </div>
+        </button>
+
+        <button type="button" class="module-card" data-open="prayers">
+          <div class="module-media">
+            <img src="assets/banner_namoz.jpeg" alt="Namoz vaqtlari" onerror="handleImgError(this, 'Namoz vaqtlari', '#fff4e5', '#a65c00')">
+          </div>
+          <div class="module-info">
+            <div class="module-text">
+              <h3>Namoz vaqtlari</h3>
+              <p>5 vaqt namoz manzaralari</p>
+            </div>
+            <span class="module-icon">☀️</span>
+          </div>
+        </button>
+
+        <button type="button" class="module-card" data-open="pillars">
+          <div class="module-media">
+            <img src="assets/banner_rukn.jpeg" alt="Islom ruknlari" onerror="handleImgError(this, 'Islom ruknlari', '#fef3e7', '#b4690e')">
+          </div>
+          <div class="module-info">
+            <div class="module-text">
+              <h3>Islom ruknlari</h3>
+              <p>5 rukn va test mashqi</p>
+            </div>
+            <span class="module-icon">⭐</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- 25 PAYG'AMBAR -->
+    <section id="quiz" class="screen quiz-screen">
+      <div class="quiz-topbar">
+        <button type="button" class="back-btn" data-home="1">← Orqaga</button>
+        <span id="progress" class="badge">1 / 25</span>
+      </div>
+
+      <div class="question-box">
+        <div class="question-row">
+          <h2 id="questionText" class="question-text"></h2>
+          <button type="button" id="playQuestion" class="audio-pill">🔊 Savol</button>
+        </div>
+      </div>
+
+      <div id="answers" class="answers-grid"></div>
+
+      <div class="quiz-footer">
+        <p id="feedback" class="feedback"></p>
+        <button type="button" id="nextBtn" class="primary next-btn" disabled>Keyingisi →</button>
+      </div>
+    </section>
+
+    <!-- NAMOZ VAQTLARI -->
+    <section id="prayers" class="screen">
+      <div class="section-head">
+        <div>
+          <h2>Namoz vaqtlari</h2>
+          <p class="sub">Besh vaqt namoz</p>
+        </div>
+        <button type="button" class="back-btn" data-home="1">← Bosh sahifa</button>
+      </div>
+      <div id="prayerCards" class="list-grid"></div>
+    </section>
+
+    <!-- ISLOM RUKNLARI -->
+    <section id="pillars" class="screen">
+      <div class="section-head">
+        <div>
+          <h2>Islom ruknlari</h2>
+          <p class="sub">5 ruknni o‘rganamiz</p>
+        </div>
+        <button type="button" class="back-btn" data-home="1">← Bosh sahifa</button>
+      </div>
+      <div id="pillarCards" class="list-grid"></div>
+      <div class="bottom-action">
+        <button type="button" id="pillarQuizBtn" class="primary full-btn">Mashqni boshlash →</button>
+      </div>
+    </section>
+
+    <!-- ISLOM RUKNLARI MASHQI -->
+    <section id="pillarQuizScreen" class="screen quiz-screen">
+      <div class="quiz-topbar">
+        <button type="button" class="back-btn" data-open="pillars">← Orqaga</button>
+        <span id="pProgress" class="badge">1 / 5</span>
+      </div>
+
+      <div class="question-box">
+        <div class="question-row">
+          <h2 id="pQuestionText" class="question-text"></h2>
+          <button type="button" id="pPlayQuestion" class="audio-pill">🔊 Tinglash</button>
+        </div>
+      </div>
+
+      <div id="pAnswers" class="answers-grid"></div>
+
+      <div class="quiz-footer">
+        <p id="pFeedback" class="feedback"></p>
+        <button type="button" id="pNextBtn" class="primary next-btn" disabled>Keyingisi →</button>
+      </div>
+    </section>
+
+    <!-- ODOB-AXLOQ: KUNLIK 15 TA + TAKROR -->
+    <section id="manners" class="screen quiz-screen">
+      <div class="quiz-topbar">
+        <button type="button" class="back-btn" data-home="1">← Orqaga</button>
+        <span id="mannersProgress" class="badge">1 / 15</span>
+      </div>
+
+      <div class="question-box">
+        <div class="question-row">
+          <h2 id="mQuestionText" class="question-text"></h2>
+          <button type="button" id="mPlayQuestion" class="audio-pill">🔊 Savol</button>
+        </div>
+      </div>
+
+      <div id="mAnswers" class="answers-grid"></div>
+
+      <div class="quiz-footer">
+        <p id="mFeedback" class="feedback"></p>
+        <button type="button" id="mNext" class="primary next-btn" disabled>Keyingisi →</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- OTA-ONA PANELI -->
+  <div id="parentModal" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Ota-ona paneli</h3>
+        <button type="button" id="parentClose" class="icon-close">✕</button>
+      </div>
+
+      <div id="pinGate">
+        <p class="muted">Sozlamalarga kirish uchun PIN-kod kiriting (standart: bo‘sh bo‘lsa yangi yarating).</p>
+        <input type="password" id="pinInput" inputmode="numeric" placeholder="PIN-kod">
+        <p id="pinError" class="feedback err"></p>
+        <div class="row">
+          <button type="button" id="pinSubmit" class="primary">Kirish</button>
+          <button type="button" id="setupPin" class="secondary">PIN yaratish</button>
+        </div>
+      </div>
+
+      <div id="parentTools" hidden>
+        <div class="day-box">
+          <p id="dayInfoText" class="muted">Kun: 1</p>
+          <div class="row">
+            <button type="button" id="nextDayBtn" class="secondary">+1 kun (test)</button>
+            <button type="button" id="resetDayBtn" class="secondary">1-kunga qaytish</button>
+          </div>
+        </div>
+
+        <label class="label">1. Odob savolini tanlang (300 ta):</label>
+        <select id="pMannerSelect"></select>
+
+        <label class="label">2. Qaysi qismni sozlaysiz (Savol yoki 4 ta variant):</label>
+        <select id="pTargetSelect"></select>
+
+        <div id="pImagePreviewWrap" class="preview-wrap">
+          <img id="pImagePreview" src="" alt="Variant rasmi">
+          <span id="pImageHint" class="muted">Bu variant uchun rasm yuklang</span>
+        </div>
+
+        <label class="label">Rasm yuklash (telefondan):</label>
+        <input type="file" id="pImageUpload" accept="image/*">
+
+        <label class="label">Ovoz yozish yoki yuklash:</label>
+        <div class="row">
+          <button type="button" id="recordBtn" class="secondary">● Ovoz yozish</button>
+          <button type="button" id="playRecorded" class="secondary" disabled>▶ Eshitish</button>
+          <button type="button" id="deleteRecorded" class="secondary" disabled>🗑 O‘chirish</button>
+        </div>
+        <input type="file" id="audioUpload" accept="audio/*">
+        <p id="recordStatus" class="muted"></p>
+
+        <div class="row" style="margin-top:12px">
+          <button type="button" id="resetCustomMedia" class="secondary">Barchasini tozalash</button>
+          <button type="button" id="parentDone" class="primary">Tayyor</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="manners_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
