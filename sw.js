@@ -1,4 +1,4 @@
-const CACHE = 'ilm-olami-v7-cache';
+const CACHE = 'ilm-olami-v11-cache';
 const FILES = [
   './',
   './index.html',
