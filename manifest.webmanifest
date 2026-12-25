@@ -1,0 +1,21 @@
+{
+  "name": "Payg‘ambarlar qissasi",
+  "short_name": "Payg‘ambarlar qissasi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef5fb",
+  "theme_color": "#eef5fb",
+  "icons": [
+    {
+      "src": "assets/1_odam.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "assets/25_muhammad.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
