@@ -8,22 +8,22 @@ const PROPHETS = [
   { id: 7, name: "Lut alayhissalom", label: "Shahar", img: "assets/7_lut.jpeg", q: "Lut alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 8, name: "Ismoil alayhissalom", label: "Zamzam", img: "assets/8_ismoil.jpeg", q: "Ismoil alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 9, name: "Ishoq alayhissalom", label: "Chodir", img: "assets/9_ishoq.jpeg", q: "Ishoq alayhissalom qissasiga qaysi rasm mos keladi?" },
-  { id: 10, name: "Yaqub alayhissalom", label: "Yulduzlar", img: "assets/10_yaqub.jpeg", q: "Yaqub alayhissalom qissasiga qaysi rasm mos keladi?" },
+  { id: 10, name: "Yaqub alayhissalom", label: "Yusufning ko'ylagi", img: "assets/10_yaqub.jpeg", q: "Yaqub alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 11, name: "Yusuf alayhissalom", label: "Quduq", img: "assets/11_yusuf.jpeg", q: "Yusuf alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 12, name: "Ayyub alayhissalom", label: "Buloq", img: "assets/12_ayyub.jpeg", q: "Ayyub alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 13, name: "Shuayb alayhissalom", label: "Tarozi", img: "assets/13_shuayb.jpeg", q: "Shuayb alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 14, name: "Muso alayhissalom", label: "Dengiz", img: "assets/14_muso.jpeg", q: "Muso alayhissalom qissasiga qaysi rasm mos keladi?" },
-  { id: 15, name: "Horun alayhissalom", label: "Aso", img: "assets/15_horun.jpeg", q: "Horun alayhissalom qissasiga qaysi rasm mos keladi?" },
+  { id: 15, name: "Horun alayhissalom", label: "Bitik", img: "assets/15_horun.jpeg", q: "Horun alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 16, name: "Zulkifl alayhissalom", label: "Sadoqat", img: "assets/16_zulkifl.jpeg", q: "Zulkifl alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 17, name: "Dovud alayhissalom", label: "Sovut", img: "assets/17_dovud.jpeg", q: "Dovud alayhissalom qissasiga qaysi rasm mos keladi?" },
-  { id: 18, name: "Sulaymon alayhissalom", label: "Saroy", img: "assets/18_sulaymon.jpeg", q: "Sulaymon alayhissalom qissasiga qaysi rasm mos keladi?" },
-  { id: 19, name: "Ilyos alayhissalom", label: "Tog‘", img: "assets/19_ilyos.jpeg", q: "Ilyos alayhissalom qissasiga qaysi rasm mos keladi?" },
-  { id: 20, name: "Al-Yasa alayhissalom", label: "Voha", img: "assets/20_alyasa.jpeg", q: "Al-Yasa alayhissalom qissasiga qaysi rasm mos keladi?" },
+  { id: 18, name: "Sulaymon alayhissalom", label: "Saroy va hudhud", img: "assets/18_sulaymon.jpeg", q: "Sulaymon alayhissalom qissasiga qaysi rasm mos keladi?" },
+  { id: 19, name: "Ilyos alayhissalom", label: "Tog‘", img: "assets/19_al_yasa.jpeg", q: "Ilyos alayhissalom qissasiga qaysi rasm mos keladi?" },
+  { id: 20, name: "Al-Yasa alayhissalom", label: "zaytun bog'lar", img: "assets/20_alyasa.jpeg", q: "Al-Yasa alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 21, name: "Yunus alayhissalom", label: "Kit", img: "assets/21_yunus.jpeg", q: "Yunus alayhissalom qissasiga qaysi rasm mos keladi?" },
   { id: 22, name: "Zakariyo alayhissalom", label: "Mehrob", img: "assets/22_zakariyo.jpeg", q: "Zakariyo alayhissalom qissasiga qaysi rasm mos keladi?" },
-  { id: 23, name: "Yahyo alayhissalom", label: "Daryo", img: "assets/23_yahyo.jpeg", q: "Yahyo alayhissalom qissasiga qaysi rasm mos keladi?" },
-  { id: 24, name: "Iso alayhissalom", label: "Xurmo", img: "assets/24_iso.jpeg", q: "Iso alayhissalom qissasiga qaysi rasm mos keladi?" },
-  { id: 25, name: "Muhammad sallallohu alayhi vasallam", label: "Madina", img: "assets/25_muhammad.jpeg", q: "Muhammad sallallohu alayhi vasallam qissalariga qaysi rasm mos keladi?" }
+  { id: 23, name: "Yahyo alayhissalom", label: "hikmat", img: "assets/23_yahyo.jpeg", q: "Yahyo alayhissalom qissasiga qaysi rasm mos keladi?" },
+  { id: 24, name: "Iso alayhissalom", label: "chaqaloq", img: "assets/24_iso.jpeg", q: "Iso alayhissalom qissasiga qaysi rasm mos keladi?" },
+  { id: 25, name: "Muhammad sallallohu alayhi vasallam", label: "qur'on", img: "assets/25_muhammad.jpeg", q: "Muhammad sallallohu alayhi vasallam qissalariga qaysi rasm mos keladi?" }
 ];
 
 const PRAYERS = [
